@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Variables</title>
+</head>
+<style>
+    /*
+     :
+     root*global variable*\ */
+     :root{
+        --color:blue;
+        --color2:orange
+     }
+    * {
+        padding: 0;
+        margin: 0;
+    }
+
+    .bar {
+        background-color:var(--color);
+    }
+    .content{
+        background-color:var(--color2,pink);<!--pink is fallback that is supposed to be used when variable is not found-->
+    }
+    ol li{
+        list-style: square;
+        padding: 10px;
+        margin: 10px;
+    }
+    ol{display: flex;}
+</style>
+
+<body>
+    <div class="bar">
+        <ol>
+            <li>home
+            </li>
+            <li>about</li>
+            <li>contacts</li>
+        </ol>
+    </div>
+    <div class="content">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione, maxime.</div>
+</body>
+
+</html>
